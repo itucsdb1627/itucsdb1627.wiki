@@ -1,1 +1,1 @@
-Welcome to the itucsdb1627 wiki!
+# Ara Aşama 2
