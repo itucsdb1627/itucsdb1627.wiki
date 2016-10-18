@@ -1,1 +1,4 @@
-Welcome to the itucsdb1627 wiki!
+itucsdb1627 Proje Sayfasına Hoşgeldiniz.
+
+Bu wiki oluşturulan projenin aşamaları hakkında bilgiler içermektedir.
+
