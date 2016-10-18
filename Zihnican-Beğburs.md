@@ -2,4 +2,4 @@
 
 kisilier.html sayfası ortak ilgilere ya da çalışma alanlarına göre iş arkadaşları bulmaya yarayacak bir sayfa olacak.
 
-![kisiler](https://postimg.org/image/pjxomxexn/)
+![kisiler.html](https://s9.postimg.org/4aa2c2yn3/kisiler.png)
