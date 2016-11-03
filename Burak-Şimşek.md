@@ -6,16 +6,16 @@ baglantilar.html sayfasının ekran görüntüsü eklendi. Bu sayfada Sosyal Med
 Bu aşamada Varlıkların eklenme,silinme,güncellenme ve aranma fonksiyonları gerçeklendi.Ekran görüntüleri aşağıya yüklendi.
 
 ![Varlık Ekleme](https://s13.postimg.org/smz578dxj/image.png)
-Ekleme Yapıldı
+      Ekleme Yapıldı
 
 ![Varlık Silme](https://s21.postimg.org/kmqwn8e1j/image.png)
-Silme Yapıldı
+      Silme Yapıldı
 
 ![Varlık Arama](https://s14.postimg.org/bhc9lfhtt/image.png)
-Arama Yapıldı
+      Arama Yapıldı
 
 ![Varlık Güncelleme](https://s15.postimg.org/f8339vkxn/image.png)
-Güncelleme Yapıldı
+      Güncelleme Yapıldı
 
 ![Varlıkların Görüntülenmesi](https://s11.postimg.org/x5al301ar/image.png)
-Son Durum
+      Son Durum
