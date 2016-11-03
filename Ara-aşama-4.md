@@ -1,0 +1,1 @@
+Bu sayfada 4. ara aşamada gerçeklenen fonksiyonlar yer almaktadır.
