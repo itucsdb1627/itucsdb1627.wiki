@@ -27,7 +27,7 @@ Bu tabloda dil bilgileri yer almaktadır. Yeni dil ekle başlığı altındaki b
 
 ![](https://s15.postimg.org/rhla99onf/dil_silindi.jpg)
 
-![](https://s13.postimg.org/d6ckxyi3b/dil_g_ncellendi.jpg)
+![](https://s21.postimg.org/atbhsm0dz/dil_g_ncelle.jpg)
 
 
 
